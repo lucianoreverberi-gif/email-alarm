@@ -118,6 +118,40 @@ Stop checking your inbox every two minutes.
 
 ## Ficha en español
 
+### PENDIENTE DE CARGAR: título y descripción corta nuevos (28/11/2026)
+
+**Por qué:** medido el 27/11, en Play en español la app **no aparece** en
+"alarma correo importante", ni entre los primeros nueve. Los textos actuales
+no contienen **ninguna** de las palabras que la gente escribe: dicen "emails",
+y nunca "correo", ni "suena", ni "silencio", ni "despertador". La que sale
+primera (Message Alarm) dice "alarma fuerte cuando llega un SMS, chat o correo
+importante, incluso en silencio". Play pesa el **título** por encima de todo,
+y después la descripción corta.
+
+**Título nuevo** (29 de 30):
+
+```
+Email Alarm: Alarma de Correo
+```
+
+**Descripción corta nueva** (77 de 80):
+
+```
+Suena como un despertador cuando llega un correo importante, aun en silencio.
+```
+
+Alternativa más corta, si la de arriba suena forzada (67 de 80):
+
+```
+Alarma de correo: suena fuerte aunque el teléfono esté en silencio.
+```
+
+Dónde se cargan: Play Console -> la app -> **Grow -> Store presence -> Main
+store listing**, selector de idioma en **Español**. Se guarda y hay que
+**recargar y releer el valor real**, que esa pantalla ya mintió antes.
+
+### Lo que está cargado hoy
+
 **Título** (máx. 30):
 
 ```
