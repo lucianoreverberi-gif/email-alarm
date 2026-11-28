@@ -80,6 +80,9 @@ class AlarmaActivity : ComponentActivity() {
 
     private fun detenerYCerrar() {
         Alarma.detener()
+        // Solo anota. El pedido de resena sale despues, cuando la persona
+        // abra la app por su cuenta: ver Resenia.
+        Resenia.anotarAlarmaApagada(this)
         finish()
     }
 }

@@ -33,8 +33,13 @@ Esto existe porque la **1.7 se publicó sin los tonos**: el reductor de recursos
 unzip -l app/build/outputs/bundle/release/email-alarm-firmado.aab | grep -E "ogg|billingclient"
 ```
 
-- [ ] Aparecen **los tonos** (`tono_*.ogg`).
+- [ ] Aparecen **los 6 tonos** (`tono_*.ogg`). **Contarlos**: si el comando
+      devuelve vacio no es que este bien, es que algo fallo. **Nunca pasarle
+      `*.aab`**: la carpeta guarda los firmados viejos, el glob expande a todos,
+      `unzip` toma el primero como archivo y el resto como filtros, y lista cero.
 - [ ] Aparecen los recursos de **Play Billing** (`com_android_billingclient_*`).
+- [ ] Desde la 1.13, aparece tambien la libreria de resenas: `review.properties`
+      y `review-ktx.properties`.
 - [ ] Si falta algo, mirar `app/build/outputs/mapping/release/resources.txt`: **"is not reachable" = lo borró el reductor**. Se arregla agregándolo a `app/src/main/res/raw/keep.xml`, no desactivando el reductor.
 - [ ] El certificado coincide con el de la 1.6, o Play lo rechaza:
       `keytool -printcert -jarfile ... -J-Duser.language=en` (en español tira `MissingFormatArgumentException`). SHA-256 esperado: empieza con `55:7E:29:75`.

@@ -167,6 +167,9 @@ class MainActivity : ComponentActivity() {
             Suscripcion.verificar(this@MainActivity)
             planes.value = Suscripcion.planes(this@MainActivity)
         }
+        // Ultimo, y solo si ya sonaron varias alarmas: este es el momento
+        // tranquilo que Google pide para el dialogo, no la pantalla de alarma.
+        Resenia.pedirSiCorresponde(this)
     }
 
     /** Desde Android 13 hace falta permiso para que la app muestre notificaciones propias. */
