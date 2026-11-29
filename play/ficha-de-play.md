@@ -5,6 +5,36 @@ Los límites de caracteres son los de Play; `play/verificar_ficha.py` los compru
 
 ---
 
+## Novedades de la 1.13 (versionCode 14) — CARGADAS
+
+Archivo firmado y verificado:
+`app/build/outputs/bundle/release/email-alarm-1.13-firmado.aab`
+(6 tonos, billing, `review-ktx`, versionCode 14 en el manifiesto.)
+
+Lo que entra: el pedido de reseña de Play (`Resenia.kt`) y los remitentes
+de ejemplo sin marcas reales. Ninguna de las dos es una función nueva que
+la persona pida, así que las notas no prometen nada.
+
+Van en **cuatro** idiomas, no dos: Play pide `en-US`, `es-419`, `es-ES` y
+`es-US`, cada uno entre sus etiquetas. Los tres de español llevan el mismo
+texto.
+
+**Español** (91/500), para `es-419`, `es-ES` y `es-US`
+
+```
+• Ejemplos más claros dentro de la app, sin nombres de empresas reales.
+• Mejoras internas.
+```
+
+**Inglés** (87/500), para `en-US`
+
+```
+• Clearer examples inside the app, with no real company names.
+• Internal improvements.
+```
+
+---
+
 ## Datos generales
 
 | Campo | Valor |
