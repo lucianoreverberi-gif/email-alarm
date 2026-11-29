@@ -60,7 +60,7 @@
             "name": "¿Puedo poner un sonido distinto para un remitente?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Las apps de correo trabajan con niveles, no con remitentes. Gmail puede avisarte solo del correo de prioridad alta y Apple Mail te deja armar una lista de VIP y recibir avisos de tus VIP y de tus buzones favoritos. Ninguna de las dos le da a un remitente un sonido capaz de despertarte, y para eso sirve una app de alarma de correo."
+              "text": "Las apps de correo trabajan con niveles, no con remitentes. Gmail puede avisarte solo del correo de prioridad alta y Apple Mail te deja armar una lista de VIP y recibir avisos de tus VIP y de tus buzones favoritos. Ninguna de las dos le da a un remitente un sonido que puedas escuchar desde otra habitación, y para eso sirve una app de alarma de correo."
             }
           },
           {
@@ -101,6 +101,7 @@
           <li><a href="#outlook">Outlook: nuevo, clásico y Windows</a></li>
           <li><a href="#apple-mail">Apple Mail en el iPhone</a></li>
           <li><a href="#limites">Lo que un aviso no puede hacer</a></li>
+          <li><a href="#comparacion">Un aviso y una alarma, lado a lado</a></li>
           <li><a href="#alarma">Cuándo necesitas una alarma</a></li>
           <li><a href="#faq">Preguntas</a></li>
         </ul>
@@ -383,14 +384,70 @@
                   <use href="/icons.svg#i-lock" /></svg
               ></span>
               <div>
-                <strong>No te va a despertar.</strong> Un aviso a las 4 de la
-                mañana es un aviso que lees a las 8. Ninguna opción de Gmail,
-                Outlook o Apple Mail convierte un correo nuevo en algo que
-                sigue sonando hasta que lo atiendas.
+                <strong>No insiste.</strong> Si el teléfono quedó en otra
+                habitación, boca abajo sobre el escritorio o en el bolsillo en
+                plena calle, el aviso pasa igual y ahí se queda. Ninguna opción
+                de Gmail, Outlook o Apple Mail convierte un correo nuevo en algo
+                que sigue sonando hasta que lo atiendas.
               </div>
             </li>
           </ul>
         </div>
+      </section>
+
+      <section class="contenedor seccion" id="comparacion">
+        <h2>Un aviso y una alarma, lado a lado</h2>
+        <p class="bajada">
+          La comparación no es contra otras apps: es contra lo que tu
+          teléfono ya trae. Android y iPhone no funcionan igual, así que la
+          tabla lo dice en cada fila.
+        </p>
+        <table class="comparacion">
+          <thead>
+            <tr>
+              <th scope="col">Cuando llega ese correo</th>
+              <th scope="col">Un aviso normal</th>
+              <th scope="col" class="nuestra">Email Alarm</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">¿Suena con el teléfono en silencio?</th>
+              <td data-col="Un aviso normal">No. Respeta el modo silencio y No Molestar.</td>
+              <td class="nuestra" data-col="Email Alarm">En Android sí, si le das ese permiso.</td>
+            </tr>
+            <tr>
+              <th scope="row">¿Sigue sonando hasta que lo apagas?</th>
+              <td data-col="Un aviso normal">No. Un sonido corto y se termina.</td>
+              <td class="nuestra" data-col="Email Alarm">Sí. Suena como un despertador de verdad: no se corta solo.</td>
+            </tr>
+            <tr>
+              <th scope="row">¿Ocupa la pantalla sobre el bloqueo?</th>
+              <td data-col="Un aviso normal">No. Queda en la lista de avisos.</td>
+              <td class="nuestra" data-col="Email Alarm">En Android sí, a pantalla completa. En iPhone llega como aviso y, al abrirlo, la alarma sigue.</td>
+            </tr>
+            <tr>
+              <th scope="row">¿Suena solo para el correo que te importa?</th>
+              <td data-col="Un aviso normal">No. Una promoción y la respuesta que esperas suenan igual.</td>
+              <td class="nuestra" data-col="Email Alarm">Sí. Por remitente, por una palabra del asunto, o las dos cosas.</td>
+            </tr>
+            <tr>
+              <th scope="row">¿Tono, días y horario propios?</th>
+              <td data-col="Un aviso normal">Uno solo para toda la app de correo.</td>
+              <td class="nuestra" data-col="Email Alarm">Cada alarma tiene los suyos.</td>
+            </tr>
+            <tr>
+              <th scope="row">¿Se conecta a tu casilla?</th>
+              <td data-col="Un aviso normal">Es tu propia app de correo.</td>
+              <td class="nuestra" data-col="Email Alarm">En Android no: lee los avisos que ya están en el teléfono. En iPhone conectas Gmail u Outlook.</td>
+            </tr>
+            <tr>
+              <th scope="row">¿Qué lleva ponerlo en marcha?</th>
+              <td data-col="Un aviso normal">Activarlo en la app y después en el teléfono, y que las dos coincidan.</td>
+              <td class="nuestra" data-col="Email Alarm">Dar un permiso una vez y escribir de quién esperas el correo.</td>
+            </tr>
+          </tbody>
+        </table>
       </section>
 
       <section class="contenedor seccion sintoma" id="alarma">
@@ -401,7 +458,8 @@
             una licitación que cierra, un resultado que esperas, un cliente que
             solo escribe de noche— lo que necesitas no es un aviso mejor. Es
             una alarma, con la única diferencia que importa: no se detiene
-            hasta que la detienes tú.
+            hasta que la detienes tú. Y si ese correo es así de importante,
+            puede hasta despertarte.
           </p>
           <ul class="notas">
             <li>
@@ -446,8 +504,8 @@
               ></span>
               <div>
                 <strong>Solo cuando quieres.</strong> Cada alarma tiene sus
-                días, sus horas y su tono, así que el correo del trabajo puede
-                despertarte un martes y no un domingo.
+                días, sus horas y su tono, así que el correo del trabajo puede sonar
+                un martes y quedarse callado un domingo.
               </div>
             </li>
           </ul>
@@ -486,7 +544,8 @@
               <strong>¿Puedo darle un sonido propio a un remitente?</strong>
               Las apps de correo trabajan con niveles, no con remitentes: Gmail
               tiene la prioridad alta y Apple Mail la lista de VIP. Ninguna
-              hace que un remitente suene lo suficiente para despertarte.
+              hace que un remitente suene lo suficiente para oírlo desde otra
+              habitación.
             </div>
           </li>
           <li>

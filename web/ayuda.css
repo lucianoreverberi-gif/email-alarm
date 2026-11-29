@@ -72,3 +72,44 @@
   .captura { position: static; }
   .captura .marco, .captura img.suelta { max-width: 260px; }
 }
+
+
+/* Comparacion: tabla de verdad en pantalla ancha, bloques apilados en el
+   telefono. El marcado sigue siendo una tabla en los dos casos, porque una
+   tabla es tambien lo que lee un buscador cuando alguien compara dos cosas. */
+.comparacion {
+  width: 100%; border-collapse: collapse; margin-top: 26px;
+}
+.comparacion th, .comparacion td {
+  padding: 14px 16px; text-align: left; vertical-align: top;
+  border-bottom: 1px solid var(--borde);
+}
+.comparacion thead th {
+  font-size: .78rem; letter-spacing: .05em; text-transform: uppercase;
+  color: var(--suave); border-bottom: 2px solid var(--borde);
+}
+.comparacion tbody th { width: 32%; font-weight: 600; color: var(--texto); }
+.comparacion td { color: var(--suave); }
+.comparacion .nuestra {
+  background: var(--verde-suave); color: var(--verde-texto); font-weight: 600;
+}
+
+@media (max-width: 760px) {
+  /* Cuatro columnas no entran en un telefono: cada fila pasa a ser una
+     tarjeta y el nombre de la columna se imprime desde data-col. */
+  .comparacion, .comparacion tbody, .comparacion tr,
+  .comparacion td, .comparacion th { display: block; }
+  .comparacion thead { display: none; }
+  .comparacion tr {
+    background: var(--superficie); border: 1px solid var(--borde);
+    border-radius: 18px; margin-bottom: 14px; padding: 8px 4px;
+  }
+  .comparacion th, .comparacion td { border-bottom: 0; }
+  .comparacion tbody th { width: auto; padding-bottom: 2px; }
+  .comparacion td::before {
+    content: attr(data-col); display: block; margin-bottom: 3px;
+    font-size: .74rem; letter-spacing: .05em; text-transform: uppercase;
+    color: var(--suave);
+  }
+  .comparacion .nuestra { border-radius: 12px; margin: 0 12px 10px; }
+}
